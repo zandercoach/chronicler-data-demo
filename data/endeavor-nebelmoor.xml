@@ -25,6 +25,6 @@ Was sie im Turm finden, ist nicht der verlorene Zehnt. Aber es weiß, wo er gebl
         </event>
         <waypoint location="Mühlbach"/>
         <waypoint location="Turm im Nebelmoor"/>
-        <waypoint x="420" y="310" location="Bohlenweg"/>
+        <waypoint location="Bohlenweg"/>
         <session>2026-11-22</session>
     </endeavor>
