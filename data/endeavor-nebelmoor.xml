@@ -8,6 +8,7 @@ Was sie im Turm finden, ist nicht der verlorene Zehnt. Aber es weiß, wo er gebl
             <stakeholder>Mirela vom Mühlbach</stakeholder>
             <member>Alrik Rabenstein</member>
             <member>Jörn Eisenfaust</member>
+            <waypoint location="Mühlbach"/>
         </event>
         <event date="1.FLU 1003 n. F." location="Turm im Nebelmoor">
             <title>Lichter über dem Wasser</title>
@@ -17,14 +18,13 @@ Was sie im Turm finden, ist nicht der verlorene Zehnt. Aber es weiß, wo er gebl
             <member>Jörn Eisenfaust</member>
             <creature>Moorlicht</creature>
             <creature>Furtnix</creature>
+            <waypoint location="Turm im Nebelmoor"/>
         </event>
         <event date="3.FLU 1003 n. F.">
             <title>Rückweg ohne Karte</title>
             <description>Im Nebel verliert Jörn Eisenfaust erst den Pfad, dann die anderen. Seine eigene Karte hilft ihm nicht mehr.</description>
             <member>Jörn Eisenfaust</member>
+            <waypoint location="Bohlenweg"/>
         </event>
-        <waypoint location="Mühlbach"/>
-        <waypoint location="Turm im Nebelmoor"/>
-        <waypoint location="Bohlenweg"/>
         <session>2026-11-22</session>
     </endeavor>
